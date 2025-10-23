@@ -1,0 +1,4 @@
+LIBRARY OpenCVMatCPlusPlus.dll
+EXPORTS
+colorTogray @1
+FreeImgTypeData @2

@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DisplayMatToBitmap": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

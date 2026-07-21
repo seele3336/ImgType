@@ -12,3 +12,8 @@ obj/
 "### 其他临时文件 ###" 
 *.log
 *.cache
+
+*.obj
+*.sln
+*.vcxproj
+*.csproj
